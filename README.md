@@ -1,1 +1,1 @@
-# SA_9R_Q2project_chuam
+# Campus_ICT9Ruby_Q2Project_Group#2
